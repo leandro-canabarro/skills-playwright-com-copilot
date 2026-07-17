@@ -1,1 +1,9 @@
-// O Copilot vai te ajudar a implementar o handler do formulário no Step 4.
+const form = document.getElementById('newsletter-form');
+const status = document.getElementById('status');
+
+if (form && status) {
+	form.addEventListener('submit', (event) => {
+		event.preventDefault();
+		status.textContent = 'Inscrição confirmada!';
+	});
+}
